@@ -1,6 +1,6 @@
 # Welcome to Delta Lake Connectors
 
-[toc]
+TODO TOC
 
 ## Introduction
 
@@ -57,6 +57,5 @@ An immutable snapshot of the state of the log at some delta version.
 - to get a list of the metadata files stored in this snapshot, use the `getAllFiles` method
 - to read the actual data that the metadata files reference, use the `open` method. It returns an iterator over the rows of data located in the DeltaLog's `dataPath`
 
-#### 
-
 ### Usage
+
